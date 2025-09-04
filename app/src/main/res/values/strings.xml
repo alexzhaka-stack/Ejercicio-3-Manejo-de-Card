@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ListaComida</string>
+
+    <string name="desayuno">Desayunos en familia</string>
+    <string name="desayuno_precio">$120</string>
+    <string name="desayuno_oferta">30% de descuento de 8 a 12 hrs</string>
+
+    <string name="hamburger">Hamburguesa extra grande</string>
+    <string name="hamburger_precio">$95</string>
+    <string name="hamburger_oferta">Viernes 3x2</string>
+
+
+    <string name="pizza">Pizzas a la orden</string>
+    <string name="pizza_precio">$150</string>
+    <string name="pizza_oferta">Viernes a solo $100</string>
+
+    <string name="postre">Disfruta de los postres</string>
+    <string name="postre_precio">$70</string>
+    <string name="postre_oferta">90% de descuento en cuentas de mas de $900</string>
+
+    <string name="pozole">Cualquier día es noche mexicana con Pozole</string>
+    <string name="pozole_precio">$130</string>
+    <string name="pozole_oferta">En septiembre 2x1</string>
+
+    <string name="tacos">Tacos de guisado</string>
+    <string name="tacos_precio">$38</string>
+    <string name="tacos_oferta">Trae 5 amigos, obten 50% de descuento.</string>
+</resources>
